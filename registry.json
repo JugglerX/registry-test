@@ -1,0 +1,44 @@
+{
+  "name": "shadcnblocks",
+  "homepage": "https://shadcnblocks.com",
+  "items": [
+    {
+      "name": "emoji-picker-emoji-picker-basic",
+      "type": "registry:component",
+      "title": "Emoji-picker/emoji-picker-basic",
+      "description": "A emoji-picker/emoji-picker-basic example",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": [
+        "http://localhost:3000/r/emoji-picker-emoji-picker-basic.json",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "code/example/emoji-picker/emoji-picker-basic.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "emoji-picker",
+      "type": "registry:component",
+      "title": "Emoji-picker",
+      "description": "A emoji-picker component",
+      "dependencies": ["lucide-react", "react"],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "input",
+        "popover",
+        "scroll-area",
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "code/component/emoji-picker.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}
